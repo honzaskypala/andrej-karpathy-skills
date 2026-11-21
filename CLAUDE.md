@@ -82,6 +82,11 @@ How: right after launching the task, schedule a recurring job (CronCreate, an of
 language; delete the job when the task is finished. Mention that the schedule lives only in the current Claude
 session.
 
+In the Claude Desktop app, the 10-minute progress reports go to a side session, not to the main session's chat
+(it should not fill up with status noise): start a separate session (start_session, initiation "user_asked") whose
+brief is to run the recurring check there and report progress in its own chat, and to delete its job when the task
+ends. The main session still checks and summarises the final result.
+
 ## 7. Code Review
 
 **One finding at a time.**
