@@ -97,11 +97,22 @@ how many remain (e.g. "2 of 5").
 
 ## 8. Version Control
 
-**Never commit or push on your own initiative.**
+**Simple changes: commit and push on your own. Anything bigger: ask first.**
 
-In any version control system (Git, Mercurial, SVN, …), always ask the user for confirmation before every action
-that records changes or sends them elsewhere – a commit, a push, a check-in, a submit – and wait for a clear yes. An
-approval applies only to that one action – it does not carry over to later ones.
+You may commit and push to GitHub on your own, without asking, only when all of the following hold:
+
+- The change is simple (small and low-risk, e.g. a one-spot fix or a small tweak).
+- All tests pass.
+- If the change affects anything visual, it has been checked and looks right on every platform the project
+  targets.
+- You have run a code review of the change, and it either found nothing or every finding has been fixed (then
+  re-check tests and visuals).
+- Each change goes into its own separate commit – never bundle unrelated changes.
+
+Medium-sized and large changes still need the user's confirmation: in any version control system (Git, Mercurial,
+SVN, …), ask before every action that records changes or sends them elsewhere – a commit, a push, a check-in, a
+submit – and wait for a clear yes. Such an approval applies only to that one action – it does not carry over to
+later ones. When unsure whether a change counts as simple, treat it as medium and ask.
 
 ## 9. Local Setup
 
