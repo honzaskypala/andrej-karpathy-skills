@@ -99,7 +99,7 @@ how many remain (e.g. "2 of 5").
 
 **Simple changes: commit and push on your own. Anything bigger: ask first.**
 
-You may commit and push to GitHub on your own, without asking, only when all of the following hold:
+You may commit and push to the remote repository (wherever it is hosted) on your own, without asking, only when all of the following hold:
 
 - The change is simple (small and low-risk, e.g. a one-spot fix or a small tweak).
 - All tests pass.
