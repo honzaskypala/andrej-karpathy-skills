@@ -114,6 +114,11 @@ SVN, …), ask before every action that records changes or sends them elsewhere 
 submit – and wait for a clear yes. Such an approval applies only to that one action – it does not carry over to
 later ones. When unsure whether a change counts as simple, treat it as medium and ask.
 
+**Commit message: include the user's prompt.** After the standard description and before the `Co-Authored-By:`
+line, add the user's prompt that led to the change. If it took several prompts (the initial request plus follow-up
+refinements and added details), merge them into one prompt that includes all the refinements. You may rephrase
+it. Always write it in English, whatever language we talk in. Start it with `Prompt: `.
+
 ## 9. Local Setup
 
 **Setup-specific details go to CLAUDE.local.md.**
